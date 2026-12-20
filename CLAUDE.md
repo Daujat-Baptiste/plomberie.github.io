@@ -6,34 +6,6 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Site web statique pour un plombier chauffagiste. Pages HTML/CSS/JS pures, sans framework ni build step — déployable directement sur un hébergement mutualisé ou GitHub Pages.
 
-## Structure cible
-
-```
-index.html          # Accueil
-services.html       # Services (plomberie, chauffage, sanitaire…)
-realisations.html   # Galerie de réalisations
-contact.html        # Formulaire de contact / coordonnées
-css/
-  style.css         # Feuille de styles principale
-js/
-  main.js           # Scripts communs (menu mobile, etc.)
-img/                # Images optimisées (WebP prioritaire)
-```
-
-## Développement local
-
-Ouvrir directement les fichiers HTML dans un navigateur, ou lancer un serveur local simple :
-
-```bash
-# Python (disponible partout)
-python -m http.server 8080
-
-# Node (si npx disponible)
-npx serve .
-```
-
-Aucun build, aucune compilation nécessaire.
-
 ## Conventions
 
 - HTML sémantique (`<header>`, `<main>`, `<section>`, `<footer>`, `<nav>`).
